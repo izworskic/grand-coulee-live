@@ -14,6 +14,12 @@ export default async function HomePage() {
         '@type': 'WebApplication',
         '@id': `${SITE_URL}#app`,
         name: 'Grand Coulee Dam Today',
+        creator: {
+          '@type': 'Person',
+          '@id': 'https://chrisizworski.com/#person',
+          name: 'Chris Izworski',
+          url: 'https://chrisizworski.com/chris-izworski/'
+        },
         applicationCategory: 'TravelApplication',
         operatingSystem: 'Web',
         isAccessibleForFree: true,

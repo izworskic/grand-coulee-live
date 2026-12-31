@@ -17,19 +17,21 @@ const aerial = {
 export const metadata: Metadata = {
   metadataBase: new URL('https://chrisizworski.com'),
   title: 'Grand Coulee Dam Today | Tours, Laser Show & Conditions | Chris Izworski',
-  description: 'Plan a Grand Coulee Dam visit today with visitor center status, next tour, laser show time, weather, Lake Roosevelt context and a live visit planner.',
+  description: 'Check Grand Coulee Dam visitor hours, the next tour, laser show times, local weather and Lake Roosevelt conditions. By Chris Izworski.',
+  authors: [{name: 'Chris Izworski', url: 'https://chrisizworski.com/chris-izworski/'}],
+  creator: 'Chris Izworski',
   alternates: {
     canonical: '/national-tools/grand-coulee/',
     types: { 'application/rss+xml': 'https://chrisizworski.com/tools/feed.xml' },
   },
   openGraph: {
-    title: 'Grand Coulee Dam Today | Tours, Laser Show & Conditions',
-    description: 'See what is open today, the next plant tour, laser show timing, weather and live Grand Coulee visitor conditions.',
+    title: 'Grand Coulee Dam Today | Tours, Laser Show & Conditions | Chris Izworski',
+    description: 'See what is open today, the next plant tour, laser show timing, weather and live Grand Coulee visitor conditions. By Chris Izworski.',
     type: 'website',
     images: [aerial],
     url: '/national-tools/grand-coulee/'
   },
-  twitter: { card: 'summary_large_image', images: [aerial], title: 'Grand Coulee Dam Today', description: 'Tour times, laser show timing, weather and live visitor conditions.' },
+  twitter: { card: 'summary_large_image', images: [aerial], title: 'Grand Coulee Dam Today | Chris Izworski', description: 'Tour times, laser show timing, weather and live visitor conditions. By Chris Izworski.' },
   other: { 'google-adsense-account': 'ca-pub-8222782620788075' }
 };
 

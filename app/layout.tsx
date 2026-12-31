@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     images: [aerial],
     url: '/national-tools/grand-coulee/'
   },
-  twitter: { card: 'summary_large_image', images: [aerial], title: 'Grand Coulee Dam Today | Chris Izworski', description: 'Tour times, laser show timing, weather and live visitor conditions. By Chris Izworski.' },
+  twitter: { card: 'summary_large_image', images: [{url: "https://chrisizworski.com/assets/x-cards/grand-coulee-dam-today-5494aced-chris-izworski.jpg", width: 1200, height: 630, alt: "Grand Coulee Dam Today. Page by Chris Izworski."}], title: 'Grand Coulee Dam Today | Chris Izworski', description: 'Tour times, laser show timing, weather and live visitor conditions. By Chris Izworski.' },
   other: { 'google-adsense-account': 'ca-pub-8222782620788075' }
 };
 

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'See whether the Grand Coulee Dam laser light show is scheduled tonight, the show time, sunset and evening weather before you go. By Chris Izworski.',
   alternates: { canonical },
   openGraph: { title: shareTitle, description: shareDescription, url: canonical },
-  twitter: { card: 'summary_large_image', title: shareTitle, description: shareDescription }
+  twitter: { card: 'summary_large_image', images: [{url: "https://chrisizworski.com/assets/x-cards/grand-coulee-dam-91648c4f-chris-izworski.jpg", width: 1200, height: 630, alt: "Grand Coulee Dam. Page by Chris Izworski."}], title: shareTitle, description: shareDescription }
 };
 
 export default async function LaserShowPage(){

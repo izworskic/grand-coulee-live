@@ -16,7 +16,7 @@ const aerial = {
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://chrisizworski.com'),
-  title: 'Grand Coulee Dam Today | Tours, Laser Show & Conditions',
+  title: 'Grand Coulee Dam Today | Tours, Laser Show & Conditions | Chris Izworski',
   description: 'Plan a Grand Coulee Dam visit today with visitor center status, next tour, laser show time, weather, Lake Roosevelt context and a live visit planner.',
   alternates: {
     canonical: '/national-tools/grand-coulee/',
